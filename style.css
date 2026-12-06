@@ -1047,6 +1047,25 @@ footer {
   filter: grayscale(0%) opacity(1);
 }
 
+/* ── EQUAL OPPORTUNITY BAR ── */
+.eo-bar {
+  padding: 14px 48px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.eo-bar p {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .eo-bar { padding: 14px 20px; }
+}
+
 /* ── SCROLL REVEAL ── */
 .reveal {
   opacity: 0;
